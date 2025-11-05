@@ -1,0 +1,54 @@
+:root {
+  --bg: #fafafa;
+  --text: #222;
+  --accent: #ff6f61; /* Anda bisa ganti warna aksen */
+  --card-bg: #fff;
+  --radius: 8px;
+  --gap: 24px;
+  --container-max: 1100px;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; height:100%; background: var(--bg); color: var(--text); }
+.container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--gap); }
+
+/* Header */
+.site-header { padding: var(--gap) 0; background: var(--card-bg); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.brand { margin:0; font-size: 2rem; font-weight: 700; color: var(--accent); }
+.site-nav ul { list-style:none; padding:0; display:flex; gap: var(--gap); }
+.site-nav a { text-decoration:none; color: var(--text); font-weight:600; }
+.site-nav a:hover { color: var(--accent); }
+
+/* Grid utama */
+.main-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--gap);
+  padding: var(--gap) 0;
+}
+.project-card { background: var(--card-bg); border-radius: var(--radius); overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.05); transition: transform 0.3s ease; }
+.project-card img { width:100%; display:block; }
+.project-card h2 { margin:12px; font-size:1.25rem; }
+
+/* Hover effect */
+.project-card:hover { transform: translateY(-4px); }
+
+/* Section about / contact */
+.section { padding: var(--gap) 0; }
+.section h2 { font-size:1.75rem; margin-bottom:12px; }
+
+/* Footer */
+.site-footer { 
+  text-align:center; 
+  padding: 2px;
+  margin-top: auto;
+  background-color: aqua;
+  font-size:0.9rem; 
+  color:#555; }
+
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .site-nav ul { flex-direction: column; gap:12px; }
+}

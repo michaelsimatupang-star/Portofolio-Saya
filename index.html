@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Michael Simatupang</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Michael Simatupang</h1>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid" id="works">
+    <!-- Grid proyek -->
+    <article class="project-card">
+      <a href="#proj1"><img src="assets/image/foto 1.jpg" alt="Project 1"></a>
+      <h2>Project 1</h2>
+    </article>
+    <article class="project-card">
+      <a href="#proj2"><img src="assets/image/foto2.jpg" alt="Project 2"></a>
+      <h2>Project 2</h2>
+    </article>
+    <article class="project-card">
+      <a href="#proj3"><img src="assets/image/foto3.jpg" alt="Project 3"></a>
+      <h2>Project 3</h2>
+    </article>
+    <!-- tambah lebih banyak proyek sesuai kebutuhan -->
+  </main>
+
+  <section class="about section" id="about">
+    <div class="container">
+      <h2>Tentang Saya</h2>
+      <p> Saya adalah seseorang yang aktif dan memiliki semangat tinggi. Saya suka berolahraga dan jalan-jalan, karena bagi saya aktivitas tersebut membantu menjaga fokus, kesehatan, dan kreativitas.
+Saya terbiasa bekerja dengan disiplin dan tanggung jawab, serta mudah beradaptasi dengan lingkungan baru.
+Saya mencari kesempatan untuk berkembang, belajar hal-hal baru, dan berkontribusi secara positif dalam tim maupun lingkungan kerja.</p>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2>Kontak</h2>
+      <p>Email: michael.simatupang@student.rosma.ac.id</p>
+      <p>Telepon/WhatsApp: +62 82165545264</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Michael Simatupang</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
